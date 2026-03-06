@@ -1,0 +1,21 @@
+{
+  "name": "free-agent",
+  "displayName": "Free Agent",
+  "description": "Autonomous AI coding agent using free OpenRouter LLMs with failover — persistent memory, tool execution, hardened commit workflow.",
+  "version": "0.0.1",
+  "publisher": "CurtisFranks",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "repository": { "type": "git", "url": "https://github.com/chf3198/free-agent.git" },
+  "engines": { "vscode": "^1.74.0" },
+  "categories": ["AI", "Other"],
+  "keywords": ["ai", "agent", "openrouter", "llm", "coding assistant", "autonomous", "free", "copilot"],
+  "extensionKind": ["ui"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": []
+  },
+  "scripts": {
+    "vscode:prepublish": "echo 'not yet implemented'"
+  }
+}

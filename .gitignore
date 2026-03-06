@@ -1,0 +1,7 @@
+.env
+*.vsix
+node_modules/
+agent/__pycache__/
+agent/*.pyc
+.session.json
+scratch/
